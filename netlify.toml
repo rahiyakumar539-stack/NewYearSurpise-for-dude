@@ -1,0 +1,4 @@
+[build]
+  # Install dependencies only when the environment has not already done so.
+  command = "(test -x node_modules/.bin/vite || npm ci --include=dev) && npm run build"
+  publish = "dist"
