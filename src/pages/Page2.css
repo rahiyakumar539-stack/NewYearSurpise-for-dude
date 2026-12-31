@@ -1,0 +1,266 @@
+.page2-top-banner {
+  position: absolute;
+  left: 50%;
+  top: 1.8%;
+  transform: translateX(-50%);
+  width: min(68%, 92vh);
+  padding: 4px 14px;
+  z-index: 22;
+  text-align: center;
+  border-radius: 6px;
+  font-family: 'Lora', Georgia, serif;
+  font-weight: 700;
+  color: #2b0907;
+  font-size: clamp(9px, 1.45vh, 14px);
+  line-height: 1.38;
+  letter-spacing: 0.5px;
+}
+
+.page2-recap-header {
+  position: absolute;
+  left: 46%;
+  top: 10.2%;
+  transform: translateX(-50%);
+  width: 42%;
+  z-index: 24;
+  text-align: center;
+  pointer-events: none;
+}
+
+.page2-2026-num {
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: clamp(28px, 5.1vh, 56px);
+  line-height: 0.9;
+  color: #d61522;
+  -webkit-text-stroke: 2px #fce4b4;
+  text-shadow:
+    0 3px 0 #70040a,
+    0 6px 14px rgba(0, 0, 0, 0.65);
+  letter-spacing: 4px;
+}
+
+.page2-recap-banner {
+  margin-top: -1px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 2px 22px 4px;
+  background: radial-gradient(ellipse at center, #fff8e8 0%, #f5dbb1 75%, #e3be84 100%);
+  border: 2px solid #c38f4d;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.55);
+  font-family: 'Playfair Display', serif;
+  font-weight: 900;
+  font-size: clamp(18px, 3.3vh, 38px);
+  color: #bc0f1a;
+  letter-spacing: 3px;
+  -webkit-text-stroke: 0.6px #78040a;
+}
+
+.page2-wooden-sign {
+  left: 2.2%;
+  top: 39%;
+  width: clamp(145px, 23vh, 225px);
+  height: clamp(130px, 24vh, 215px);
+  font-size: clamp(11px, 1.95vh, 19px);
+  z-index: 24;
+}
+
+.page2-penguin-peek {
+  right: 2.5%;
+  top: 4.5%;
+  width: clamp(160px, 32vh, 290px);
+  height: clamp(175px, 35vh, 320px);
+  z-index: 25;
+  overflow: hidden;
+}
+
+.page2-lantern {
+  left: 2.5%;
+  bottom: 4.2%;
+  width: clamp(78px, 14vh, 130px);
+  height: clamp(115px, 24vh, 215px);
+  z-index: 28;
+}
+
+.page2-gift-red {
+  left: calc(2.5% + 11.5vh);
+  bottom: 4.8%;
+  width: clamp(65px, 11vh, 105px);
+  height: clamp(68px, 13.5vh, 125px);
+  z-index: 27;
+}
+
+.page2-gift-cream {
+  left: calc(2.5% + 9vh);
+  bottom: 4.2%;
+  width: clamp(48px, 8vh, 78px);
+  height: clamp(50px, 9.8vh, 92px);
+  z-index: 29;
+}
+
+.page2-next {
+  position: absolute;
+  right: 2.5%;
+  bottom: 4.2%;
+  width: clamp(150px, 25vh, 230px);
+  height: clamp(68px, 13vh, 118px);
+  z-index: 32;
+}
+
+/* Well-proportioned Desktop photo boxes with maximum visible photo area */
+.page2-frame {
+  width: clamp(156px, min(17.2vw, 24.5vh), 245px);
+  height: clamp(112px, 16vh, 178px);
+  padding: 4px 5px 3px;
+  font-size: clamp(9.5px, 1.45vh, 14px);
+  z-index: 20;
+}
+
+/* Balanced Desktop 3-column collage centered around 46% with clean spacing */
+.p2-m-0 { left: calc(46% - 42.5vh); top: 21.6%; --base-rot: -7deg; }
+.p2-m-1 { left: calc(46% - 12vh); top: 26.2%; --base-rot: 1deg; }
+.p2-m-2 { left: calc(46% + 15.5vh); top: 25.4%; --base-rot: 4deg; }
+
+.p2-m-3 { left: calc(46% - 39vh); top: 40.8%; --base-rot: -4deg; }
+.p2-m-4 { left: calc(46% - 11.5vh); top: 41.8%; --base-rot: 1deg; }
+.p2-m-5 { left: calc(46% + 16vh); top: 41.8%; --base-rot: 4deg; }
+
+.p2-m-6 { left: calc(46% - 38.2vh); top: 57.4%; --base-rot: -3deg; }
+.p2-m-7 { left: calc(46% - 11vh); top: 58.4%; --base-rot: 0.5deg; }
+.p2-m-8 { left: calc(46% + 16vh); top: 58.6%; --base-rot: 4deg; }
+
+.p2-m-9 { left: calc(46% - 37vh); top: 74%; --base-rot: -4deg; }
+.p2-m-10 { left: calc(46% - 10.5vh); top: 74.4%; --base-rot: 0.5deg; }
+.p2-m-11 { left: calc(46% + 16vh); top: 74.6%; --base-rot: 3deg; }
+
+.page2-poinsettia-left { left: 4%; top: 22.5%; width: clamp(75px, 13vh, 120px); z-index: 19; }
+.page2-poinsettia-right { right: 3.5%; top: 46%; width: clamp(105px, 19vh, 175px); z-index: 19; }
+.page2-poinsettia-mini1 { left: calc(46% + 10.5vh); top: 35%; width: clamp(46px, 8vh, 72px); z-index: 19; }
+.page2-poinsettia-mini2 { left: calc(46% - 43vh); top: 53.5%; width: clamp(48px, 8.4vh, 76px); z-index: 19; }
+
+.page2-candycane-left { left: 2.5%; bottom: 22%; width: clamp(42px, 7.5vh, 72px); z-index: 19; transform: rotate(-16deg); }
+.page2-candycane-right { right: 4%; bottom: 18%; width: clamp(48px, 8.5vh, 80px); z-index: 19; transform: rotate(12deg); }
+
+.page2-bow-1 { left: calc(46% - 43.5vh); top: 20%; width: clamp(48px, 8vh, 75px); z-index: 23; }
+.page2-bow-2 { left: calc(46% + 36.5vh); top: 40%; width: clamp(38px, 6.2vh, 60px); z-index: 23; }
+.page2-bow-3 { left: calc(46% - 39.5vh); top: 56%; width: clamp(38px, 6.2vh, 60px); z-index: 23; }
+.page2-bow-4 { left: calc(46% + 36.5vh); top: 72.5%; width: clamp(36px, 5.8vh, 56px); z-index: 23; }
+
+.page2-heart-accent {
+  position: absolute;
+  color: #dc1420;
+  font-size: clamp(14px, 2vh, 22px);
+  z-index: 24;
+  pointer-events: none;
+  filter: drop-shadow(0 0 3px #f9e4be);
+}
+
+.page2-heart-1 { left: calc(46% - 16vh); top: 37%; }
+.page2-heart-2 { left: calc(46% + 12.5vh); top: 55.5%; }
+.page2-heart-3 { left: calc(46% - 13vh); top: 71.5%; }
+
+/* Mobile Portrait Layout matching Reference Image 2 Mobile Version */
+@media (max-width: 768px) {
+  .page2-top-banner {
+    top: 1.8%;
+    width: 82%;
+    padding: 4px 6px;
+    font-size: clamp(6.8px, 2vw, 9.5px);
+    line-height: 1.32;
+    letter-spacing: 0.2px;
+  }
+
+  .page2-recap-header {
+    left: 44%;
+    top: 14.5%;
+    width: 58%;
+  }
+
+  .page2-2026-num {
+    font-size: clamp(28px, 9.5vw, 44px);
+  }
+
+  .page2-recap-banner {
+    padding: 2px 14px 4px;
+    font-size: clamp(18px, 6vw, 28px);
+  }
+
+  .page2-penguin-peek {
+    right: 1%;
+    top: 14.5%;
+    width: 34%;
+    height: 18%;
+  }
+
+  .page2-wooden-sign {
+    left: 2%;
+    top: 29.5%;
+    width: 28%;
+    height: 14.5%;
+    font-size: clamp(8.5px, 2.5vw, 12px);
+  }
+
+  .page2-frame {
+    width: 26%;
+    height: 11.2%;
+    font-size: clamp(7.5px, 2.3vw, 11px);
+    padding: 4px;
+  }
+
+  .p2-m-0 { left: 32.5%; top: 34.5%; width: 20.5%; height: 10.5%; --base-rot: -3deg; }
+  .p2-m-1 { left: 54.5%; top: 33.8%; width: 20.5%; height: 10.5%; --base-rot: 1deg; }
+  .p2-m-2 { left: 76.5%; top: 34.8%; width: 20.5%; height: 10.5%; --base-rot: 3deg; }
+
+  .p2-m-3 { left: 10%; top: 47.5%; --base-rot: -2deg; }
+  .p2-m-4 { left: 38%; top: 47.5%; --base-rot: 0.5deg; }
+  .p2-m-5 { left: 66%; top: 47.5%; --base-rot: 2deg; }
+
+  .p2-m-6 { left: 10%; top: 60.5%; --base-rot: -2deg; }
+  .p2-m-7 { left: 38%; top: 60.5%; --base-rot: 0.5deg; }
+  .p2-m-8 { left: 66%; top: 60.5%; --base-rot: 2deg; }
+
+  .p2-m-9 { left: 10%; top: 73.5%; --base-rot: -2deg; }
+  .p2-m-10 { left: 38%; top: 73.5%; --base-rot: 0.5deg; }
+  .p2-m-11 { left: 66%; top: 73.5%; --base-rot: 2deg; }
+
+  .page2-poinsettia-left { left: 1%; top: 47%; width: 15%; }
+  .page2-poinsettia-right { right: 1%; top: 53%; width: 15%; }
+  .page2-poinsettia-mini1,
+  .page2-poinsettia-mini2,
+  .page2-heart-accent { display: none; }
+  .page2-candycane-left { left: 1%; bottom: 16%; width: 9%; }
+  .page2-candycane-right { display: none; }
+  .page2-bow-1 { left: 30%; top: 32.8%; width: 9%; }
+  .page2-bow-2, .page2-bow-3, .page2-bow-4 { display: none; }
+
+  .page2-lantern {
+    left: 2%;
+    bottom: 2.5%;
+    width: 17%;
+    height: 13.5%;
+  }
+
+  .page2-gift-red {
+    left: 19%;
+    bottom: 2.5%;
+    width: 13%;
+    height: 7.5%;
+  }
+
+  .page2-gift-cream {
+    left: 27%;
+    bottom: 2%;
+    width: 9%;
+    height: 5.5%;
+  }
+
+  .page2-next {
+    right: 3%;
+    bottom: 2.5%;
+    width: 39%;
+    height: 8.5%;
+  }
+}
